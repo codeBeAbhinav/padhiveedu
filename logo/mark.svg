@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 390" style="fill-rule:evenodd;clip-rule:evenodd;">
+                <path id="Pin-body--house-head-" d="M120,10L168,49.4L168,22L188,22L188,65.8L232,102L218,102L218,198C218,214 212,228 204,242L120,350L36,242C28,228 22,214 22,198L22,102L8,102L120,10ZM80,126L80,112L108,112L108,104L132,104L132,112L160,112L160,126L80,126ZM86,131L106.4,131L108.8,222L92,222L86,131ZM110.82,131L129.18,131L127.56,222L112.44,222L110.82,131ZM133.6,131L154,131L148,222L131.2,222L133.6,131Z" style="fill:#141414;"></path>
+                <path id="Dustbin" d="M80,126L80,112L108,112L108,104L132,104L132,112L160,112L160,126L80,126ZM86,131L106.4,131L108.8,222L92,222L86,131ZM110.82,131L129.18,131L127.56,222L112.44,222L110.82,131ZM133.6,131L154,131L148,222L131.2,222L133.6,131Z" style="fill:#E4572E;fill-rule:nonzero;"></path>
+                <ellipse id="Ring-inner" cx="120" cy="364" rx="50" ry="9" style="fill:none;stroke:#141414;stroke-width:7px;"></ellipse>
+                <ellipse id="Ring-outer" cx="120" cy="364" rx="94" ry="17" style="fill:none;stroke:#141414;stroke-opacity:0.5;stroke-width:4.2px;"></ellipse></svg>
